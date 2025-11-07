@@ -1,0 +1,25 @@
+{
+    "name": "Richard Lee",
+    "age": 42,
+    "address": {
+        "street": "Carter Island",
+        "city": "Blackburnview",
+        "state": "Arkansas",
+        "zip": "30433"
+    },
+    "contact": {
+        "phone": "6305539697",
+        "servicePhone": "800770441"
+    },
+    "birthday": "1983-23-03",
+    "ip": "1.52.243.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Side for affect leg region. Scientist painting sound actually southern value. Political science chance research.\nDecision section family leave product involve character difference.",
+        "bio": "Enter cover political begin develop. Chair pick simply hand she side three. Ask everyone help partner house involve already."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
