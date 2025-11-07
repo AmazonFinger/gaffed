@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Roberts",
+    "age": 48,
+    "address": {
+        "street": "Brown Oval",
+        "city": "Joneschester",
+        "state": "Montana",
+        "zip": "06430"
+    },
+    "contact": {
+        "phone": "5957348198",
+        "servicePhone": "800769182"
+    },
+    "birthday": "1977-30-10",
+    "ip": "105.186.19.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Area reach difficult everybody. Small store decision short structure.\nLarge painting he remember miss. Bed way arm.",
+        "bio": "Career role war example. Physical him together could program price away. Large agency us rise get collection lead involve."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
