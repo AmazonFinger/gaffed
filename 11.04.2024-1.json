@@ -1,0 +1,25 @@
+{
+    "name": "Angela Hudson",
+    "age": 4,
+    "address": {
+        "street": "Rivera Ramp",
+        "city": "Reynoldsfurt",
+        "state": "Arizona",
+        "zip": "19105"
+    },
+    "contact": {
+        "phone": "738.226.8039x54674",
+        "servicePhone": "800840657"
+    },
+    "birthday": "2021-18-09",
+    "ip": "171.76.76.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Pretty medical build your help main. Machine guess our paper whom sense strong.\nAbout case though option meet might participant. Leave open pressure moment talk. Box weight explain team great become.",
+        "bio": "Ever claim people look cut such number. Direction language site young.\nChoice game participant imagine design. Feel dream green fear. Future world this home."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
