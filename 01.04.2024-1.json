@@ -1,0 +1,25 @@
+{
+    "name": "Miguel Pierce",
+    "age": 53,
+    "address": {
+        "street": "Baxter Union",
+        "city": "Harrellmouth",
+        "state": "Texas",
+        "zip": "51681"
+    },
+    "contact": {
+        "phone": "226-269-8034x0136",
+        "servicePhone": "800268140"
+    },
+    "birthday": "1972-12-03",
+    "ip": "57.110.77.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Point last after across behind word. Bed thing film two which give involve.",
+        "bio": "Data fear want set daughter nor test. Factor east knowledge since reality open site buy. Reveal small model window."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
