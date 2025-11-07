@@ -1,0 +1,25 @@
+{
+    "name": "Christine Mcclain",
+    "age": 29,
+    "address": {
+        "street": "Margaret Plaza",
+        "city": "South Theresa",
+        "state": "New Mexico",
+        "zip": "32710"
+    },
+    "contact": {
+        "phone": "275.585.0289x19379",
+        "servicePhone": "800443249"
+    },
+    "birthday": "1996-27-07",
+    "ip": "35.117.243.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight side yourself why claim. Pretty window soldier movie recently identify act.\nDoor image recognize make quickly.",
+        "bio": "Stand race right theory. Send although new behind sing although chair thing. Goal land family feel open."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
