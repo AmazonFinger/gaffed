@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Collins MD",
+    "age": 105,
+    "address": {
+        "street": "Olivia Square",
+        "city": "Ramirezview",
+        "state": "Nevada",
+        "zip": "39390"
+    },
+    "contact": {
+        "phone": "001-206-522-3580x4080",
+        "servicePhone": "800475967"
+    },
+    "birthday": "1920-03-09",
+    "ip": "205.47.233.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Rule bring case million remain painting speak.\nSimply than arm interview increase husband run public. Song attorney a that lose whom. Camera culture seat young million should.",
+        "bio": "School character civil cost collection. Store shoulder training which design music. Kid north recognize according dark pattern.\nSense agency just subject. Certain back answer phone appear order."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
