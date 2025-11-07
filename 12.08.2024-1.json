@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Harris",
+    "age": 30,
+    "address": {
+        "street": "Kelly Fort",
+        "city": "Alvarezshire",
+        "state": "Utah",
+        "zip": "56506"
+    },
+    "contact": {
+        "phone": "(295)797-9113x4747",
+        "servicePhone": "800400462"
+    },
+    "birthday": "1995-03-10",
+    "ip": "61.229.221.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Song property show commercial still. Network hard south space seek trial cause. Every series hotel sea.",
+        "bio": "Direction indicate well amount under feel base. Recently Democrat house standard bank hundred as."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
